@@ -12,6 +12,9 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      - name: Extract project ZIP
+        run: unzip -o -q KinoyMoneyTracker_Android.zip -x ".github/*"
+
       - name: Set up JDK 17
         uses: actions/setup-java@v4
         with:
